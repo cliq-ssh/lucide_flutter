@@ -2108,12 +2108,32 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## baseball
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/baseball.svg" width="100">
+  ///
+  /// [View "baseball" on lucide.dev](https://lucide.dev/icons/baseball)
+  static const IconData baseball = IconData(
+    59564,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## baseline
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/baseline.svg" width="100">
   ///
   /// [View "baseline" on lucide.dev](https://lucide.dev/icons/baseline)
   static const IconData baseline = IconData(
     57989,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## basketball
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/basketball.svg" width="100">
+  ///
+  /// [View "basketball" on lucide.dev](https://lucide.dev/icons/basketball)
+  static const IconData basketball = IconData(
+    59565,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -2204,6 +2224,16 @@ class LucideIcons {
   /// [View "battery" on lucide.dev](https://lucide.dev/icons/battery)
   static const IconData battery = IconData(
     57427,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## beach-ball
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/beach-ball.svg" width="100">
+  ///
+  /// [View "beach-ball" on lucide.dev](https://lucide.dev/icons/beach-ball)
+  static const IconData beachBall = IconData(
+    59566,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -3124,6 +3154,16 @@ class LucideIcons {
   /// [View "bowl-chopsticks" on lucide.dev](https://lucide.dev/icons/bowl-chopsticks)
   static const IconData bowlChopsticks = IconData(
     59543,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## bowling
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/bowling.svg" width="100">
+  ///
+  /// [View "bowling" on lucide.dev](https://lucide.dev/icons/bowling)
+  static const IconData bowling = IconData(
+    59567,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -9988,6 +10028,26 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## football-helmet
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/football-helmet.svg" width="100">
+  ///
+  /// [View "football-helmet" on lucide.dev](https://lucide.dev/icons/football-helmet)
+  static const IconData footballHelmet = IconData(
+    59568,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## football
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/football.svg" width="100">
+  ///
+  /// [View "football" on lucide.dev](https://lucide.dev/icons/football)
+  static const IconData football = IconData(
+    59569,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## footprints
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/footprints.svg" width="100">
   ///
@@ -10664,6 +10724,16 @@ class LucideIcons {
   /// [View "goal" on lucide.dev](https://lucide.dev/icons/goal)
   static const IconData goal = IconData(
     58533,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## golf-ball
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/golf-ball.svg" width="100">
+  ///
+  /// [View "golf-ball" on lucide.dev](https://lucide.dev/icons/golf-ball)
+  static const IconData golfBall = IconData(
+    59570,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -11704,6 +11774,26 @@ class LucideIcons {
   /// [View "ice-cream" on lucide.dev](https://lucide.dev/icons/ice-cream)
   static const IconData iceCream = IconData(
     58195,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## ice-hockey
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/ice-hockey.svg" width="100">
+  ///
+  /// [View "ice-hockey" on lucide.dev](https://lucide.dev/icons/ice-hockey)
+  static const IconData iceHockey = IconData(
+    59329,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## ice-skate
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/ice-skate.svg" width="100">
+  ///
+  /// [View "ice-skate" on lucide.dev](https://lucide.dev/icons/ice-skate)
+  static const IconData iceSkate = IconData(
+    59571,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -18978,6 +19068,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## shuttlecock
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/shuttlecock.svg" width="100">
+  ///
+  /// [View "shuttlecock" on lucide.dev](https://lucide.dev/icons/shuttlecock)
+  static const IconData shuttlecock = IconData(
+    59572,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## sidebar-close
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/sidebar-close.svg" width="100">
   ///
@@ -21708,6 +21808,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## table-tennis
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/table-tennis.svg" width="100">
+  ///
+  /// [View "table-tennis" on lucide.dev](https://lucide.dev/icons/table-tennis)
+  static const IconData tableTennis = IconData(
+    59573,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## table
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/table.svg" width="100">
   ///
@@ -21864,6 +21974,16 @@ class LucideIcons {
   /// [View "telescope" on lucide.dev](https://lucide.dev/icons/telescope)
   static const IconData telescope = IconData(
     58821,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## tennis-ball
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/tennis-ball.svg" width="100">
+  ///
+  /// [View "tennis-ball" on lucide.dev](https://lucide.dev/icons/tennis-ball)
+  static const IconData tennisBall = IconData(
+    59574,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
