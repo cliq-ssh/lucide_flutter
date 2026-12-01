@@ -618,6 +618,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## app-window-mac-x
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/app-window-mac-x.svg" width="100">
+  ///
+  /// [View "app-window-mac-x" on lucide.dev](https://lucide.dev/icons/app-window-mac-x)
+  static const IconData appWindowMacX = IconData(
+    59575,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## app-window-mac
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/app-window-mac.svg" width="100">
   ///
@@ -644,6 +654,16 @@ class LucideIcons {
   /// [View "app-window-plus" on lucide.dev](https://lucide.dev/icons/app-window-plus)
   static const IconData appWindowPlus = IconData(
     59529,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## app-window-x
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/app-window-x.svg" width="100">
+  ///
+  /// [View "app-window-x" on lucide.dev](https://lucide.dev/icons/app-window-x)
+  static const IconData appWindowX = IconData(
+    59576,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -5728,6 +5748,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## circle-list
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circle-list.svg" width="100">
+  ///
+  /// [View "circle-list" on lucide.dev](https://lucide.dev/icons/circle-list)
+  static const IconData circleList = IconData(
+    59577,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## circle-minus
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circle-minus.svg" width="100">
   ///
@@ -7654,6 +7684,16 @@ class LucideIcons {
   /// [View "disc" on lucide.dev](https://lucide.dev/icons/disc)
   static const IconData disc = IconData(
     57519,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## display-port
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/display-port.svg" width="100">
+  ///
+  /// [View "display-port" on lucide.dev](https://lucide.dev/icons/display-port)
+  static const IconData displayPort = IconData(
+    59578,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -13118,6 +13158,66 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## link-broken
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link-broken.svg" width="100">
+  ///
+  /// [View "link-broken" on lucide.dev](https://lucide.dev/icons/link-broken)
+  static const IconData linkBroken = IconData(
+    57756,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## link-horizontal-broken
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link-horizontal-broken.svg" width="100">
+  ///
+  /// [View "link-horizontal-broken" on lucide.dev](https://lucide.dev/icons/link-horizontal-broken)
+  static const IconData linkHorizontalBroken = IconData(
+    57757,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## link-horizontal-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link-horizontal-off.svg" width="100">
+  ///
+  /// [View "link-horizontal-off" on lucide.dev](https://lucide.dev/icons/link-horizontal-off)
+  static const IconData linkHorizontalOff = IconData(
+    57604,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## link-horizontal
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link-horizontal.svg" width="100">
+  ///
+  /// [View "link-horizontal" on lucide.dev](https://lucide.dev/icons/link-horizontal)
+  static const IconData linkHorizontal = IconData(
+    57603,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## link-interlocked
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link-interlocked.svg" width="100">
+  ///
+  /// [View "link-interlocked" on lucide.dev](https://lucide.dev/icons/link-interlocked)
+  static const IconData linkInterlocked = IconData(
+    59579,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## link-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link-off.svg" width="100">
+  ///
+  /// [View "link-off" on lucide.dev](https://lucide.dev/icons/link-off)
+  static const IconData linkOff = IconData(
+    59580,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## link
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/link.svg" width="100">
   ///
@@ -16438,12 +16538,152 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## person-arms-spread
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-arms-spread.svg" width="100">
+  ///
+  /// [View "person-arms-spread" on lucide.dev](https://lucide.dev/icons/person-arms-spread)
+  static const IconData personArmsSpread = IconData(
+    57886,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-cycling
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-cycling.svg" width="100">
+  ///
+  /// [View "person-cycling" on lucide.dev](https://lucide.dev/icons/person-cycling)
+  static const IconData personCycling = IconData(
+    57810,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-ellipse
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-ellipse.svg" width="100">
+  ///
+  /// [View "person-ellipse" on lucide.dev](https://lucide.dev/icons/person-ellipse)
+  static const IconData personEllipse = IconData(
+    59581,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-height
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-height.svg" width="100">
+  ///
+  /// [View "person-height" on lucide.dev](https://lucide.dev/icons/person-height)
+  static const IconData personHeight = IconData(
+    59582,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-running
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-running.svg" width="100">
+  ///
+  /// [View "person-running" on lucide.dev](https://lucide.dev/icons/person-running)
+  static const IconData personRunning = IconData(
+    59583,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-sitting
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-sitting.svg" width="100">
+  ///
+  /// [View "person-sitting" on lucide.dev](https://lucide.dev/icons/person-sitting)
+  static const IconData personSitting = IconData(
+    59584,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## person-standing
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-standing.svg" width="100">
   ///
   /// [View "person-standing" on lucide.dev](https://lucide.dev/icons/person-standing)
   static const IconData personStanding = IconData(
     57886,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-swimming
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-swimming.svg" width="100">
+  ///
+  /// [View "person-swimming" on lucide.dev](https://lucide.dev/icons/person-swimming)
+  static const IconData personSwimming = IconData(
+    59585,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-walking-cane
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-walking-cane.svg" width="100">
+  ///
+  /// [View "person-walking-cane" on lucide.dev](https://lucide.dev/icons/person-walking-cane)
+  static const IconData personWalkingCane = IconData(
+    59586,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-walking-stick
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-walking-stick.svg" width="100">
+  ///
+  /// [View "person-walking-stick" on lucide.dev](https://lucide.dev/icons/person-walking-stick)
+  static const IconData personWalkingStick = IconData(
+    59587,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-walking
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-walking.svg" width="100">
+  ///
+  /// [View "person-walking" on lucide.dev](https://lucide.dev/icons/person-walking)
+  static const IconData personWalking = IconData(
+    59588,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-wheelchair-mobility
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-wheelchair-mobility.svg" width="100">
+  ///
+  /// [View "person-wheelchair-mobility" on lucide.dev](https://lucide.dev/icons/person-wheelchair-mobility)
+  static const IconData personWheelchairMobility = IconData(
+    58007,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person-wheelchair
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person-wheelchair.svg" width="100">
+  ///
+  /// [View "person-wheelchair" on lucide.dev](https://lucide.dev/icons/person-wheelchair)
+  static const IconData personWheelchair = IconData(
+    59589,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## person
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/person.svg" width="100">
+  ///
+  /// [View "person" on lucide.dev](https://lucide.dev/icons/person)
+  static const IconData person = IconData(
+    59590,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## persons-holding-hands
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/persons-holding-hands.svg" width="100">
+  ///
+  /// [View "persons-holding-hands" on lucide.dev](https://lucide.dev/icons/persons-holding-hands)
+  static const IconData personsHoldingHands = IconData(
+    59591,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -20624,6 +20864,16 @@ class LucideIcons {
   /// [View "square-library" on lucide.dev](https://lucide.dev/icons/square-library)
   static const IconData squareLibrary = IconData(
     58703,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## square-list
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/square-list.svg" width="100">
+  ///
+  /// [View "square-list" on lucide.dev](https://lucide.dev/icons/square-list)
+  static const IconData squareList = IconData(
+    59592,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
