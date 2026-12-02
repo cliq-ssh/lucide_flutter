@@ -18708,6 +18708,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## search-sparkles
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/search-sparkles.svg" width="100">
+  ///
+  /// [View "search-sparkles" on lucide.dev](https://lucide.dev/icons/search-sparkles)
+  static const IconData searchSparkles = IconData(
+    59593,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## search-x
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/search-x.svg" width="100">
   ///
