@@ -3498,6 +3498,26 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## bug-stop
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/bug-stop.svg" width="100">
+  ///
+  /// [View "bug-stop" on lucide.dev](https://lucide.dev/icons/bug-stop)
+  static const IconData bugStop = IconData(
+    59594,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## bug-x
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/bug-x.svg" width="100">
+  ///
+  /// [View "bug-x" on lucide.dev](https://lucide.dev/icons/bug-x)
+  static const IconData bugX = IconData(
+    59595,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## bug
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/bug.svg" width="100">
   ///
@@ -10998,6 +11018,36 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## grid-lines-horizontal
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/grid-lines-horizontal.svg" width="100">
+  ///
+  /// [View "grid-lines-horizontal" on lucide.dev](https://lucide.dev/icons/grid-lines-horizontal)
+  static const IconData gridLinesHorizontal = IconData(
+    59596,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## grid-lines-vertical
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/grid-lines-vertical.svg" width="100">
+  ///
+  /// [View "grid-lines-vertical" on lucide.dev](https://lucide.dev/icons/grid-lines-vertical)
+  static const IconData gridLinesVertical = IconData(
+    59597,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## grid-lines
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/grid-lines.svg" width="100">
+  ///
+  /// [View "grid-lines" on lucide.dev](https://lucide.dev/icons/grid-lines)
+  static const IconData gridLines = IconData(
+    59598,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## grid
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/grid.svg" width="100">
   ///
@@ -11224,6 +11274,16 @@ class LucideIcons {
   /// [View "handle-bottom-right" on lucide.dev](https://lucide.dev/icons/handle-bottom-right)
   static const IconData handleBottomRight = IconData(
     59293,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## hands-folded
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/hands-folded.svg" width="100">
+  ///
+  /// [View "hands-folded" on lucide.dev](https://lucide.dev/icons/hands-folded)
+  static const IconData handsFolded = IconData(
+    59599,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -11734,6 +11794,16 @@ class LucideIcons {
   /// [View "house-plug" on lucide.dev](https://lucide.dev/icons/house-plug)
   static const IconData housePlug = IconData(
     58864,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## house-plus-center
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/house-plus-center.svg" width="100">
+  ///
+  /// [View "house-plus-center" on lucide.dev](https://lucide.dev/icons/house-plus-center)
+  static const IconData housePlusCenter = IconData(
+    59600,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -15448,6 +15518,26 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## navigation-vertical-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/navigation-vertical-off.svg" width="100">
+  ///
+  /// [View "navigation-vertical-off" on lucide.dev](https://lucide.dev/icons/navigation-vertical-off)
+  static const IconData navigationVerticalOff = IconData(
+    58023,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## navigation-vertical
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/navigation-vertical.svg" width="100">
+  ///
+  /// [View "navigation-vertical" on lucide.dev](https://lucide.dev/icons/navigation-vertical)
+  static const IconData navigationVertical = IconData(
+    57636,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## navigation
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/navigation.svg" width="100">
   ///
@@ -17694,6 +17784,16 @@ class LucideIcons {
   /// [View "rectangle-landscape-play" on lucide.dev](https://lucide.dev/icons/rectangle-landscape-play)
   static const IconData rectangleLandscapePlay = IconData(
     59520,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## rectangle-vertical-arrow-down
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/rectangle-vertical-arrow-down.svg" width="100">
+  ///
+  /// [View "rectangle-vertical-arrow-down" on lucide.dev](https://lucide.dev/icons/rectangle-vertical-arrow-down)
+  static const IconData rectangleVerticalArrowDown = IconData(
+    59601,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -23734,6 +23834,16 @@ class LucideIcons {
   /// [View "user-round-star" on lucide.dev](https://lucide.dev/icons/user-round-star)
   static const IconData userRoundStar = IconData(
     59298,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## user-round-stethoscope
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/user-round-stethoscope.svg" width="100">
+  ///
+  /// [View "user-round-stethoscope" on lucide.dev](https://lucide.dev/icons/user-round-stethoscope)
+  static const IconData userRoundStethoscope = IconData(
+    59602,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
