@@ -3838,6 +3838,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## calendar-rss
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/calendar-rss.svg" width="100">
+  ///
+  /// [View "calendar-rss" on lucide.dev](https://lucide.dev/icons/calendar-rss)
+  static const IconData calendarRss = IconData(
+    59603,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## calendar-search
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/calendar-search.svg" width="100">
   ///
@@ -3894,6 +3904,26 @@ class LucideIcons {
   /// [View "calendars" on lucide.dev](https://lucide.dev/icons/calendars)
   static const IconData calendars = IconData(
     59047,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## camcorder-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/camcorder-off.svg" width="100">
+  ///
+  /// [View "camcorder-off" on lucide.dev](https://lucide.dev/icons/camcorder-off)
+  static const IconData camcorderOff = IconData(
+    59604,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## camcorder
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/camcorder.svg" width="100">
+  ///
+  /// [View "camcorder" on lucide.dev](https://lucide.dev/icons/camcorder)
+  static const IconData camcorder = IconData(
+    59605,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -11934,6 +11964,16 @@ class LucideIcons {
   /// [View "image-down" on lucide.dev](https://lucide.dev/icons/image-down)
   static const IconData imageDown = IconData(
     58684,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## image-exclamation-point
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/image-exclamation-point.svg" width="100">
+  ///
+  /// [View "image-exclamation-point" on lucide.dev](https://lucide.dev/icons/image-exclamation-point)
+  static const IconData imageExclamationPoint = IconData(
+    59606,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
