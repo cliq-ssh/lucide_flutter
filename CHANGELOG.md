@@ -1,3 +1,6 @@
+## 1.89.0
+- Update lucide version to 1.89.0 (see full changelog at https://github.com/lucide-icons/lucide/releases/tag/1.89.0)
+
 ## 1.88.0
 - Update lucide version to 1.88.0 (see full changelog at https://github.com/lucide-icons/lucide/releases/tag/1.88.0)
 
