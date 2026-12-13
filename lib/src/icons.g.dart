@@ -2518,6 +2518,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## big-wave
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/big-wave.svg" width="100">
+  ///
+  /// [View "big-wave" on lucide.dev](https://lucide.dev/icons/big-wave)
+  static const IconData bigWave = IconData(
+    59607,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## bike
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/bike.svg" width="100">
   ///
@@ -11804,6 +11814,16 @@ class LucideIcons {
   /// [View "house-cog" on lucide.dev](https://lucide.dev/icons/house-cog)
   static const IconData houseCog = IconData(
     59272,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## house-crack-ground
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/house-crack-ground.svg" width="100">
+  ///
+  /// [View "house-crack-ground" on lucide.dev](https://lucide.dev/icons/house-crack-ground)
+  static const IconData houseCrackGround = IconData(
+    59608,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -24254,6 +24274,16 @@ class LucideIcons {
   /// [View "voicemail" on lucide.dev](https://lucide.dev/icons/voicemail)
   static const IconData voicemail = IconData(
     57768,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## volcano
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/volcano.svg" width="100">
+  ///
+  /// [View "volcano" on lucide.dev](https://lucide.dev/icons/volcano)
+  static const IconData volcano = IconData(
+    59609,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
