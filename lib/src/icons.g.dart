@@ -5408,6 +5408,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## circle-dollar-sign-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circle-dollar-sign-off.svg" width="100">
+  ///
+  /// [View "circle-dollar-sign-off" on lucide.dev](https://lucide.dev/icons/circle-dollar-sign-off)
+  static const IconData circleDollarSignOff = IconData(
+    59610,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## circle-dollar-sign
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circle-dollar-sign.svg" width="100">
   ///
@@ -5978,6 +5988,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## circle-small-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circle-small-off.svg" width="100">
+  ///
+  /// [View "circle-small-off" on lucide.dev](https://lucide.dev/icons/circle-small-off)
+  static const IconData circleSmallOff = IconData(
+    59611,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## circle-small
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circle-small.svg" width="100">
   ///
@@ -6054,6 +6074,16 @@ class LucideIcons {
   /// [View "circle" on lucide.dev](https://lucide.dev/icons/circle)
   static const IconData circle = IconData(
     57462,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## circles-small
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/circles-small.svg" width="100">
+  ///
+  /// [View "circles-small" on lucide.dev](https://lucide.dev/icons/circles-small)
+  static const IconData circlesSmall = IconData(
+    59612,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -6464,6 +6494,16 @@ class LucideIcons {
   /// [View "clock-plus" on lucide.dev](https://lucide.dev/icons/clock-plus)
   static const IconData clockPlus = IconData(
     58983,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## clock-x
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/clock-x.svg" width="100">
+  ///
+  /// [View "clock-x" on lucide.dev](https://lucide.dev/icons/clock-x)
+  static const IconData clockX = IconData(
+    59613,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -8054,6 +8094,16 @@ class LucideIcons {
   /// [View "drumstick" on lucide.dev](https://lucide.dev/icons/drumstick)
   static const IconData drumstick = IconData(
     57947,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## duck
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/duck.svg" width="100">
+  ///
+  /// [View "duck" on lucide.dev](https://lucide.dev/icons/duck)
+  static const IconData duck = IconData(
+    59614,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -9768,6 +9818,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## folder-box
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/folder-box.svg" width="100">
+  ///
+  /// [View "folder-box" on lucide.dev](https://lucide.dev/icons/folder-box)
+  static const IconData folderBox = IconData(
+    59615,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## folder-check
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/folder-check.svg" width="100">
   ///
@@ -11194,6 +11254,16 @@ class LucideIcons {
   /// [View "hamburger" on lucide.dev](https://lucide.dev/icons/hamburger)
   static const IconData hamburger = IconData(
     58981,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## hammer-ball-peen
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/hammer-ball-peen.svg" width="100">
+  ///
+  /// [View "hammer-ball-peen" on lucide.dev](https://lucide.dev/icons/hammer-ball-peen)
+  static const IconData hammerBallPeen = IconData(
+    59616,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -19118,6 +19188,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## shield-arrow-right-enter
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/shield-arrow-right-enter.svg" width="100">
+  ///
+  /// [View "shield-arrow-right-enter" on lucide.dev](https://lucide.dev/icons/shield-arrow-right-enter)
+  static const IconData shieldArrowRightEnter = IconData(
+    59617,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## shield-ban
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/shield-ban.svg" width="100">
   ///
@@ -22198,6 +22278,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## table-dictionary
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/table-dictionary.svg" width="100">
+  ///
+  /// [View "table-dictionary" on lucide.dev](https://lucide.dev/icons/table-dictionary)
+  static const IconData tableDictionary = IconData(
+    59618,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## table-of-contents
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/table-of-contents.svg" width="100">
   ///
@@ -23298,6 +23388,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## trowel
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/trowel.svg" width="100">
+  ///
+  /// [View "trowel" on lucide.dev](https://lucide.dev/icons/trowel)
+  static const IconData trowel = IconData(
+    59619,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## truck-electric
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/truck-electric.svg" width="100">
   ///
@@ -23768,6 +23868,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## user-question-mark
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/user-question-mark.svg" width="100">
+  ///
+  /// [View "user-question-mark" on lucide.dev](https://lucide.dev/icons/user-question-mark)
+  static const IconData userQuestionMark = IconData(
+    59620,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## user-round-arrow-left
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/user-round-arrow-left.svg" width="100">
   ///
@@ -23864,6 +23974,16 @@ class LucideIcons {
   /// [View "user-round-plus" on lucide.dev](https://lucide.dev/icons/user-round-plus)
   static const IconData userRoundPlus = IconData(
     58476,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## user-round-question-mark
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/user-round-question-mark.svg" width="100">
+  ///
+  /// [View "user-round-question-mark" on lucide.dev](https://lucide.dev/icons/user-round-question-mark)
+  static const IconData userRoundQuestionMark = IconData(
+    59621,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -24434,6 +24554,16 @@ class LucideIcons {
   /// [View "wand" on lucide.dev](https://lucide.dev/icons/wand)
   static const IconData wand = IconData(
     57926,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## wardrobe
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/wardrobe.svg" width="100">
+  ///
+  /// [View "wardrobe" on lucide.dev](https://lucide.dev/icons/wardrobe)
+  static const IconData wardrobe = IconData(
+    59622,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
