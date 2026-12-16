@@ -12848,6 +12848,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## leather
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/leather.svg" width="100">
+  ///
+  /// [View "leather" on lucide.dev](https://lucide.dev/icons/leather)
+  static const IconData leather = IconData(
+    59623,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## lectern
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/lectern.svg" width="100">
   ///
