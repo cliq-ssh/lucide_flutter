@@ -8218,6 +8218,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## egg-crack
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/egg-crack.svg" width="100">
+  ///
+  /// [View "egg-crack" on lucide.dev](https://lucide.dev/icons/egg-crack)
+  static const IconData eggCrack = IconData(
+    59624,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## egg-fried
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/egg-fried.svg" width="100">
   ///
