@@ -12568,6 +12568,26 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## laptop-minimal-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/laptop-minimal-off.svg" width="100">
+  ///
+  /// [View "laptop-minimal-off" on lucide.dev](https://lucide.dev/icons/laptop-minimal-off)
+  static const IconData laptopMinimalOff = IconData(
+    59625,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## laptop-minimal-x
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/laptop-minimal-x.svg" width="100">
+  ///
+  /// [View "laptop-minimal-x" on lucide.dev](https://lucide.dev/icons/laptop-minimal-x)
+  static const IconData laptopMinimalX = IconData(
+    59626,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## laptop-minimal
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/laptop-minimal.svg" width="100">
   ///
@@ -12854,6 +12874,16 @@ class LucideIcons {
   /// [View "leafy-green" on lucide.dev](https://lucide.dev/icons/leafy-green)
   static const IconData leafyGreen = IconData(
     58479,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## leather-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/leather-off.svg" width="100">
+  ///
+  /// [View "leather-off" on lucide.dev](https://lucide.dev/icons/leather-off)
+  static const IconData leatherOff = IconData(
+    59627,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -16468,6 +16498,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## parallelogram
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/parallelogram.svg" width="100">
+  ///
+  /// [View "parallelogram" on lucide.dev](https://lucide.dev/icons/parallelogram)
+  static const IconData parallelogram = IconData(
+    59628,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## parasol
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/parasol.svg" width="100">
   ///
@@ -18944,6 +18984,16 @@ class LucideIcons {
   /// [View "search-exclamation-point" on lucide.dev](https://lucide.dev/icons/search-exclamation-point)
   static const IconData searchExclamationPoint = IconData(
     59111,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## search-plus
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/search-plus.svg" width="100">
+  ///
+  /// [View "search-plus" on lucide.dev](https://lucide.dev/icons/search-plus)
+  static const IconData searchPlus = IconData(
+    59629,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
