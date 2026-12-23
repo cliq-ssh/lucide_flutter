@@ -1818,6 +1818,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## badge-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/badge-off.svg" width="100">
+  ///
+  /// [View "badge-off" on lucide.dev](https://lucide.dev/icons/badge-off)
+  static const IconData badgeOff = IconData(
+    59630,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## badge-percent
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/badge-percent.svg" width="100">
   ///
@@ -3758,12 +3768,42 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## calendar-day-first
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/calendar-day-first.svg" width="100">
+  ///
+  /// [View "calendar-day-first" on lucide.dev](https://lucide.dev/icons/calendar-day-first)
+  static const IconData calendarDayFirst = IconData(
+    59631,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## calendar-day-last
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/calendar-day-last.svg" width="100">
+  ///
+  /// [View "calendar-day-last" on lucide.dev](https://lucide.dev/icons/calendar-day-last)
+  static const IconData calendarDayLast = IconData(
+    59632,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## calendar-days
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/calendar-days.svg" width="100">
   ///
   /// [View "calendar-days" on lucide.dev](https://lucide.dev/icons/calendar-days)
   static const IconData calendarDays = IconData(
     58041,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## calendar-dot
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/calendar-dot.svg" width="100">
+  ///
+  /// [View "calendar-dot" on lucide.dev](https://lucide.dev/icons/calendar-dot)
+  static const IconData calendarDot = IconData(
+    59633,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -4088,12 +4128,32 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## car-plug
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/car-plug.svg" width="100">
+  ///
+  /// [View "car-plug" on lucide.dev](https://lucide.dev/icons/car-plug)
+  static const IconData carPlug = IconData(
+    59634,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## car-taxi-front
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/car-taxi-front.svg" width="100">
   ///
   /// [View "car-taxi-front" on lucide.dev](https://lucide.dev/icons/car-taxi-front)
   static const IconData carTaxiFront = IconData(
     58622,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## car-zap
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/car-zap.svg" width="100">
+  ///
+  /// [View "car-zap" on lucide.dev](https://lucide.dev/icons/car-zap)
+  static const IconData carZap = IconData(
+    59635,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -22438,6 +22498,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## tag-cog
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/tag-cog.svg" width="100">
+  ///
+  /// [View "tag-cog" on lucide.dev](https://lucide.dev/icons/tag-cog)
+  static const IconData tagCog = IconData(
+    59636,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## tag-plus
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/tag-plus.svg" width="100">
   ///
@@ -23824,6 +23894,16 @@ class LucideIcons {
   /// [View "user-circle" on lucide.dev](https://lucide.dev/icons/user-circle)
   static const IconData userCircle = IconData(
     58465,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## user-clock
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/user-clock.svg" width="100">
+  ///
+  /// [View "user-clock" on lucide.dev](https://lucide.dev/icons/user-clock)
+  static const IconData userClock = IconData(
+    59637,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
