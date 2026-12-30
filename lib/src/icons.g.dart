@@ -23368,6 +23368,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## trash-rotate-ccw
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/trash-rotate-ccw.svg" width="100">
+  ///
+  /// [View "trash-rotate-ccw" on lucide.dev](https://lucide.dev/icons/trash-rotate-ccw)
+  static const IconData trashRotateCcw = IconData(
+    59638,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## trash
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/trash.svg" width="100">
   ///
@@ -24298,12 +24308,32 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## users-plus
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/users-plus.svg" width="100">
+  ///
+  /// [View "users-plus" on lucide.dev](https://lucide.dev/icons/users-plus)
+  static const IconData usersPlus = IconData(
+    59639,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## users-round-collaboration
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/users-round-collaboration.svg" width="100">
   ///
   /// [View "users-round-collaboration" on lucide.dev](https://lucide.dev/icons/users-round-collaboration)
   static const IconData usersRoundCollaboration = IconData(
     59312,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## users-round-plus
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/users-round-plus.svg" width="100">
+  ///
+  /// [View "users-round-plus" on lucide.dev](https://lucide.dev/icons/users-round-plus)
+  static const IconData usersRoundPlus = IconData(
+    59640,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
