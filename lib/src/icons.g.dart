@@ -1468,6 +1468,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## arrows-out-vertical-in-horizontal
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/arrows-out-vertical-in-horizontal.svg" width="100">
+  ///
+  /// [View "arrows-out-vertical-in-horizontal" on lucide.dev](https://lucide.dev/icons/arrows-out-vertical-in-horizontal)
+  static const IconData arrowsOutVerticalInHorizontal = IconData(
+    59641,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## arrows-to-axis-dashed-horizontal
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/arrows-to-axis-dashed-horizontal.svg" width="100">
   ///
@@ -1994,6 +2004,16 @@ class LucideIcons {
   /// [View "bangladeshi-taka" on lucide.dev](https://lucide.dev/icons/bangladeshi-taka)
   static const IconData bangladeshiTaka = IconData(
     59277,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## banknote-arrow-bend-up-left
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/banknote-arrow-bend-up-left.svg" width="100">
+  ///
+  /// [View "banknote-arrow-bend-up-left" on lucide.dev](https://lucide.dev/icons/banknote-arrow-bend-up-left)
+  static const IconData banknoteArrowBendUpLeft = IconData(
+    59642,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -6588,6 +6608,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## clothes-iron
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/clothes-iron.svg" width="100">
+  ///
+  /// [View "clothes-iron" on lucide.dev](https://lucide.dev/icons/clothes-iron)
+  static const IconData clothesIron = IconData(
+    59643,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## cloud-alert
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/cloud-alert.svg" width="100">
   ///
@@ -10074,6 +10104,16 @@ class LucideIcons {
   /// [View "folder-network" on lucide.dev](https://lucide.dev/icons/folder-network)
   static const IconData folderNetwork = IconData(
     59518,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## folder-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/folder-off.svg" width="100">
+  ///
+  /// [View "folder-off" on lucide.dev](https://lucide.dev/icons/folder-off)
+  static const IconData folderOff = IconData(
+    59644,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -14444,6 +14484,26 @@ class LucideIcons {
   /// [View "martini" on lucide.dev](https://lucide.dev/icons/martini)
   static const IconData martini = IconData(
     58083,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## material-roll-off
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/material-roll-off.svg" width="100">
+  ///
+  /// [View "material-roll-off" on lucide.dev](https://lucide.dev/icons/material-roll-off)
+  static const IconData materialRollOff = IconData(
+    59645,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## material-roll
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/material-roll.svg" width="100">
+  ///
+  /// [View "material-roll" on lucide.dev](https://lucide.dev/icons/material-roll)
+  static const IconData materialRoll = IconData(
+    59646,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );
@@ -19958,6 +20018,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## smartphone-music
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/smartphone-music.svg" width="100">
+  ///
+  /// [View "smartphone-music" on lucide.dev](https://lucide.dev/icons/smartphone-music)
+  static const IconData smartphoneMusic = IconData(
+    59647,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## smartphone-nfc
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/smartphone-nfc.svg" width="100">
   ///
@@ -22818,6 +22888,16 @@ class LucideIcons {
     fontPackage: 'lucide_flutter',
   );
 
+  /// ## text-margins
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/text-margins.svg" width="100">
+  ///
+  /// [View "text-margins" on lucide.dev](https://lucide.dev/icons/text-margins)
+  static const IconData textMargins = IconData(
+    59648,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
   /// ## text-pen
   /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/text-pen.svg" width="100">
   ///
@@ -24744,6 +24824,56 @@ class LucideIcons {
   /// [View "wardrobe" on lucide.dev](https://lucide.dev/icons/wardrobe)
   static const IconData wardrobe = IconData(
     59622,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## warehouse-arrow-down
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/warehouse-arrow-down.svg" width="100">
+  ///
+  /// [View "warehouse-arrow-down" on lucide.dev](https://lucide.dev/icons/warehouse-arrow-down)
+  static const IconData warehouseArrowDown = IconData(
+    59649,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## warehouse-arrow-up
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/warehouse-arrow-up.svg" width="100">
+  ///
+  /// [View "warehouse-arrow-up" on lucide.dev](https://lucide.dev/icons/warehouse-arrow-up)
+  static const IconData warehouseArrowUp = IconData(
+    59650,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## warehouse-lock
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/warehouse-lock.svg" width="100">
+  ///
+  /// [View "warehouse-lock" on lucide.dev](https://lucide.dev/icons/warehouse-lock)
+  static const IconData warehouseLock = IconData(
+    59651,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## warehouse-opened
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/warehouse-opened.svg" width="100">
+  ///
+  /// [View "warehouse-opened" on lucide.dev](https://lucide.dev/icons/warehouse-opened)
+  static const IconData warehouseOpened = IconData(
+    59652,
+    fontFamily: 'LucideIcons',
+    fontPackage: 'lucide_flutter',
+  );
+
+  /// ## warehouse-plug
+  /// <img src="https://raw.githubusercontent.com/lucide-icons/lucide/refs/heads/main/icons/warehouse-plug.svg" width="100">
+  ///
+  /// [View "warehouse-plug" on lucide.dev](https://lucide.dev/icons/warehouse-plug)
+  static const IconData warehousePlug = IconData(
+    59653,
     fontFamily: 'LucideIcons',
     fontPackage: 'lucide_flutter',
   );

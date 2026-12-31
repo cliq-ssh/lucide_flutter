@@ -1,6 +1,6 @@
 # lucide_flutter
 
-A Flutter package for [Lucide](https://lucide.dev/) icons. (`v1.97.0`)
+A Flutter package for [Lucide](https://lucide.dev/) icons. (`v1.98.0`)
 
 ## Usage
 
